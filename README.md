@@ -33,7 +33,9 @@ Copy the entire `skills/release-roadmap` folder into your agent's skills directo
 
 ## Feedback
 
-[Open an issue](https://github.com/yxmm-wxe/agent-skills/issues) to tell me what you tried, where you got stuck, or what would make the skill more useful. Use fictional data in screenshots and examples.
+[Open an issue](https://github.com/yxmm-wxe/agent-skills/issues/new/choose) to tell me what you tried, where you got stuck, or what would make the skill more useful. Use fictional data in screenshots and examples.
+
+Read the [contribution guide](CONTRIBUTING.md) before submitting a pull request.
 
 ## License
 

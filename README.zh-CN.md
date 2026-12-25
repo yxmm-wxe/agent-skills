@@ -33,7 +33,9 @@ python scripts/generate_roadmap.py assets/example.json --as-of 2032-05-15 -o pre
 
 ## 使用反馈
 
-欢迎在 [Issues](https://github.com/yxmm-wxe/agent-skills/issues) 分享使用场景、遇到的问题或改进建议。请用虚构数据制作截图和复现示例。
+欢迎在 [Issues](https://github.com/yxmm-wxe/agent-skills/issues/new/choose) 分享使用场景、遇到的问题或改进建议。请用虚构数据制作截图和复现示例。
+
+提交 PR 前，请阅读[贡献指南](CONTRIBUTING.md)。
 
 ## 许可证
 
