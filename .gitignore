@@ -1,0 +1,7 @@
+__pycache__/
+.venv/
+*.pyc
+*.json
+!assets/example.json
+*.png
+!assets/preview.png

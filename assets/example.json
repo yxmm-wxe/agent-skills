@@ -1,0 +1,38 @@
+{
+  "product": "Example Product",
+  "year": 2032,
+  "releases": [
+    {
+      "name": "Atlas 1.0",
+      "color": "#006C78",
+      "side": "above",
+      "milestones": [
+        { "date": "2032-02-03", "stage": "CC" },
+        { "date": "2032-02-18", "stage": "DEV" },
+        { "date": "2032-03-04", "stage": "MKT" }
+      ]
+    },
+    {
+      "name": "Beacon 2.0",
+      "color": "#6947A7",
+      "side": "below",
+      "milestones": [
+        { "date": "2032-05-06", "stage": "CC" },
+        { "date": "2032-05-20", "stage": "DEV" },
+        { "date": "2032-06-03", "stage": "MKT" }
+      ]
+    },
+    {
+      "name": "Atlas 1.1",
+      "color": "#A05324",
+      "side": "above",
+      "milestones": [{ "window": ["2032-09", "2032-10"], "stage": "MKT est." }]
+    },
+    {
+      "name": "Beacon 2.1",
+      "color": "#365792",
+      "side": "below",
+      "milestones": [{ "from_month": "2032-11", "stage": "Plan" }]
+    }
+  ]
+}
