@@ -2,6 +2,6 @@ __pycache__/
 .venv/
 *.pyc
 *.json
-!assets/example.json
+!skills/release-roadmap/assets/example.json
 *.png
-!assets/preview.png
+!skills/release-roadmap/assets/preview.png
